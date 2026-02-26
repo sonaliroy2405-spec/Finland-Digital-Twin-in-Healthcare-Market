@@ -1,1 +1,0 @@
-# Finland-Digital-Twin-in-Healthcare-Market
